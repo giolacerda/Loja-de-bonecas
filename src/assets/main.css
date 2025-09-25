@@ -1,0 +1,130 @@
+/* main.css */
+
+/* Reset e base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #ffe3f0, #f0f7ff);
+    color: #333;
+}
+
+/* Layout do site */
+.corpo__site {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    padding: 40px;
+}
+
+/* Card */
+.corpo__card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 20px;
+    max-width: 300px;
+    width: 100%;
+    transition: transform 0.2s ease;
+}
+
+.corpo__card:hover {
+    transform: translateY(-5px);
+}
+
+/* Título da boneca */
+.nome_Boneca {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #ff69b4;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+/* Preço */
+.preco__Boneca {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #ff4500;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Imagem */
+.corpo__card img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+/* Botões */
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 15px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: background 0.2s ease, transform 0.2s ease;
+    margin-right: 10px;
+}
+
+/* Botão Ver Detalhes */
+.botao__Detalhes {
+    background-color: #8a2be2;
+    color: #fff;
+}
+
+.botao__Detalhes:hover {
+    background-color: #7a1fd1;
+    transform: scale(1.05);
+}
+
+.botoes__container {
+    display: flex;
+    justify-content: center; /* centraliza horizontalmente */
+    gap: 10px; /* espaço entre os botões */
+    margin-top: 15px; /* distância do conteúdo acima */
+}
+
+
+/* Botão Adicionar ao Carrinho */
+.adicionar__Carrinho {
+    background-color: #ff1493;
+    color: #fff;
+}
+
+.adicionar__Carrinho:hover {
+    background-color: #e01383;
+    transform: scale(1.05);
+}
+
+/* Descrição da boneca */
+.descricao__Boneca {
+    background-color: #fce4ff;
+    padding: 12px;
+    border-radius: 12px;
+    margin-top: 15px;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+/* main.css */
+.mensagem-carrinho {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #ffdd57;
+  color: #333;
+  padding: 10px 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  font-weight: bold;
+}
+
